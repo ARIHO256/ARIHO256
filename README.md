@@ -8,7 +8,7 @@
 
 ## 👋 Hi, I’m Ariho
 
-I build web applications with **React, TypeScript, Python and Django**. I like following a feature all the way from a form in the browser to the API that validates the data and the database that stores it.
+I build web applications with **React, TypeScript, Python and Django**. I work on both sides of the API, from the forms people fill in to the code that validates and stores their data.
 
 I joined **EVZone Group Africa** in 2024 while studying at **Bugema University**, where I earned my BSc in Software Engineering in November 2026.
 
@@ -18,7 +18,7 @@ I joined **EVZone Group Africa** in 2024 while studying at **Bugema University**
 
 **Software Engineer** · EVZone Group Africa · 2024–2026
 
-I built responsive shopping pages, connected them to REST APIs and worked on seller onboarding. I also investigated bugs and helped the team test and deploy updates.
+I build responsive shopping pages and connect them to REST APIs. My work at EVZone included seller onboarding, investigating bugs and testing releases with the team.
 
 **[Explore the marketplace ↗](https://evzonemarketplace.com/)** &nbsp; · &nbsp; [Supplier portal ↗](https://supplier.evzonemarketplace.com/)
 
