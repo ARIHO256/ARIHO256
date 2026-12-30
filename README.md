@@ -1,6 +1,8 @@
 # 👋 Hi, I'm Ariho Nowamaani  
 ### 🚀 Frontend developer crafting thoughtful, fast experiences from Uganda
 
+**[View my portfolio](https://a-bout-me-git-main-ariho256s-projects.vercel.app/)**
+
 <p>
   <img src="https://komarev.com/ghpvc/?username=ariho256&label=Profile%20views&color=0e75b6&style=flat" />
   <img src="https://img.shields.io/badge/Focus-Frontend%20%26%20Mobile-0e75b6?style=flat" />
@@ -15,7 +17,6 @@
 - 👨‍💻 Explore my work: [github.com/ARIHO256](https://github.com/ARIHO256)  
 - 💬 Happy to chat about **Django, Python, and Java**  
 - 📫 Reach me: **arihonowaman05@gmail.com**  
-- 📄 Portfolio: [a-bout-me.vercel.app](https://a-bout-me.vercel.app/)
 
 ## 🧰 Languages & Tools
 
