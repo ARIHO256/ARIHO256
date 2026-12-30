@@ -38,6 +38,26 @@
 
 <picture><source media="(max-width: 700px)" srcset="assets/mono/interests-mobile.svg"><img src="assets/mono/interests.svg" alt="I’m also exploring how clinic staff could manage patient records and appointments in MyDoctor HealthOS, and building Android interfaces with Flutter."></picture>
 
+<h2><img src="assets/mono/activity.svg" alt="GitHub activity"></h2>
+
+<p align="center">
+  <img width="380" src="https://github-readme-stats-fast.vercel.app/api?username=ARIHO256&amp;show_icons=true&amp;bg_color=11171e&amp;title_color=85e3cb&amp;text_color=e6edf3&amp;icon_color=ffca90&amp;ring_color=ffca90&amp;hide_border=true&amp;include_all_commits=true" alt="Public repository statistics and third-party letter grade">
+  <img width="403" src="https://streak-stats.demolab.com/?user=ARIHO256&amp;theme=dark&amp;hide_border=true&amp;background=11171E&amp;ring=FFCA90&amp;fire=FFCA90&amp;currStreakLabel=85E3CB" alt="Total contributions, current streak and longest streak">
+</p>
+
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ARIHO256&amp;bg_color=11171e&amp;color=85e3cb&amp;line=ffca90&amp;point=85e3cb&amp;area=true&amp;hide_border=true" alt="Daily GitHub contributions over the past month">
+</p>
+
+<details>
+<summary>Language breakdown and how to read these numbers</summary>
+
+<p align="center"><img width="390" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=ARIHO256&amp;layout=compact&amp;langs_count=6&amp;bg_color=11171e&amp;title_color=85e3cb&amp;text_color=e6edf3&amp;icon_color=ffca90&amp;ring_color=ffca90&amp;hide_border=true" alt="Language distribution across public repositories"></p>
+
+The letter grade is a third-party estimate based on public activity. GitHub’s contribution calendar also counts activity beyond commits. Language percentages reflect repository contents.
+
+</details>
+
 <h2><img src="assets/mono/contact.svg" alt="Get in touch"></h2>
 
 <picture><source media="(max-width: 700px)" srcset="assets/mono/roles-mobile.svg"><img src="assets/mono/roles.svg" alt="I’m interested in full-stack, frontend and backend engineering roles, as well as junior Android opportunities."></picture>
