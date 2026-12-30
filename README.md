@@ -1,73 +1,43 @@
-# 👋 Hi, I'm Ariho Nowamaani  
-### 🚀 Frontend developer crafting thoughtful, fast experiences from Uganda
-
-**[View my portfolio](https://a-bout-me-git-main-ariho256s-projects.vercel.app/)**
-
-<p>
-  <img src="https://komarev.com/ghpvc/?username=ariho256&label=Profile%20views&color=0e75b6&style=flat" />
-  <img src="https://img.shields.io/badge/Focus-Frontend%20%26%20Mobile-0e75b6?style=flat" />
-  <img src="https://img.shields.io/badge/Stack-React%20%7C%20Django%20%7C%20Python-0e75b6?style=flat" />
+<h1 align="center">Ariho Nowamaani</h1>
+<p align="center"><strong>Full-Stack Software Engineer</strong> &nbsp;·&nbsp; Kampala, Uganda</p>
+<p align="center">
+  <a href="https://a-bout-me-git-main-ariho256s-projects.vercel.app/"><strong>View portfolio</strong></a> &nbsp;·&nbsp;
+  <a href="mailto:nowamaaniariho@gmail.com">Email me</a> &nbsp;·&nbsp;
+  <a href="https://github.com/ARIHO256?tab=repositories">Browse repositories</a>
 </p>
 
-## 🧠 What I'm up to
+I build web applications with **React, TypeScript, Python and Django**. I like working on both sides of an API, from the form someone fills in to the way the server validates and stores their data.
 
+I joined **EVZone Group Africa** in 2024 while studying software engineering at **Bugema University**. I graduated with a BSc in November 2026.
 
-- 🔭 Building **Evzone Seller System** — smooth seller onboarding flow  
-- 🌱 Leveling up in **React** and **React Native**  
-- 👨‍💻 Explore my work: [github.com/ARIHO256](https://github.com/ARIHO256)  
-- 💬 Happy to chat about **Django, Python, and Java**  
-- 📫 Reach me: **arihonowaman05@gmail.com**  
+## Selected work
 
-## 🧰 Languages & Tools
+### EVZone Marketplace
+*Software Engineer · EVZone Group Africa · 2024–2026*
 
-<p>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" width="45"/>
-  <img src="https://reactnative.dev/img/header_logo.svg" width="45"/>
-  <img src="https://cdn.worldvectorlogo.com/logos/django.svg" width="45"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="45"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="45"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" width="45"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" width="45"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" width="45"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" width="45"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" width="45"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" width="45"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" width="45"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" width="45"/>
-  <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" width="45"/>
-  <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" width="45"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="45"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" width="45"/>
-  <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" width="45"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" width="45"/>
-</p>
+I built responsive shopping pages and connected them to REST APIs. I also worked on seller onboarding, investigated bugs and helped the team test and deploy updates.
 
-## 📊 GitHub Stats
+[Explore the marketplace](https://evzonemarketplace.com/) · [Visit the supplier portal](https://supplier.evzonemarketplace.com/)
 
-<p>
-  <img src="https://github-readme-stats.vercel.app/api?username=ariho256&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="210"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=ariho256&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="210"/>
-</p>
+### School Management System
+*Python · Django · Django REST Framework*
 
-## 🔥 GitHub Streak
+School staff can register students individually or upload a class list from a CSV file. The student profile brings personal details and invoices together. The API returns field-level errors when a student record fails validation.
 
-<p>
-  <img src="https://github-readme-streak-stats-eight.vercel.app/?user=ariho256&theme=tokyonight&hide_border=true" height="210"/>
-</p>
+[View repository](https://github.com/ARIHO256/schoolmanagement) · [Student records and CSV uploads](https://github.com/ARIHO256/schoolmanagement/blob/main/apps/students/views.py) · [API validation](https://github.com/ARIHO256/schoolmanagement/blob/main/School-Management-System/api/views.py)
 
-## 🌐 Connect with me
+## Technical skills
 
-<p>
-  <a href="https://twitter.com/nowamanariho">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" height="35"/>
-  </a>
-  <a href="https://kaggle.com/achiever">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" height="35"/>
-  </a>
-  <a href="https://fb.com/ariho%20nowaman">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" height="35"/>
-  </a>
-  <a href="https://instagram.com/nowaman">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" height="35"/>
-  </a>
-</p>
+| Area | Technologies |
+| :--- | :--- |
+| Frontend | React, TypeScript, JavaScript, Vite, Tailwind CSS |
+| Backend | Python, Django, Django REST Framework, Java |
+| Databases | PostgreSQL, MySQL |
+| Mobile | Flutter, Android |
+| Development tools | Git, GitHub, Docker, Linux, Ubuntu |
+
+I’m also exploring how clinic staff could manage patient records and appointments in **MyDoctor HealthOS** using React, Django REST Framework and PostgreSQL.
+
+## Get in touch
+
+I’m interested in full-stack, backend and frontend engineering roles, as well as junior Android opportunities. Reach me at [nowamaaniariho@gmail.com](mailto:nowamaaniariho@gmail.com).
