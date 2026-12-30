@@ -6,40 +6,40 @@
   <a href="mailto:nowamaaniariho@gmail.com"><img src="assets/email.svg" alt="Email me"></a>
 </p>
 
-## 👋 Hi, I’m Ariho
+<h2><img src="assets/mono/intro.svg" alt="Hi, I’m Ariho"></h2>
 
-I build web applications with **React, TypeScript, Python and Django**. I work on both sides of the API, from the forms people fill in to the code that validates and stores their data.
+<picture><source media="(max-width: 700px)" srcset="assets/mono/about-mobile.svg"><img src="assets/mono/about.svg" alt="I build web applications with React, TypeScript, Python and Django. I work on both sides of the API, from the forms people fill in to the code that validates and stores their data."></picture>
 
-I joined **EVZone Group Africa** in 2024 while studying at **Bugema University**, where I earned my BSc in Software Engineering in November 2026.
+<picture><source media="(max-width: 700px)" srcset="assets/mono/education-mobile.svg"><img src="assets/mono/education.svg" alt="I joined EVZone Group Africa in 2024 while studying at Bugema University, where I earned my BSc in Software Engineering in November 2026."></picture>
 
-## 💻 Selected work
+<h2><img src="assets/mono/work.svg" alt="Selected work"></h2>
 
-### EVZone Marketplace
+<h3><img src="assets/mono/marketplace.svg" alt="EVZone Marketplace"></h3>
 
-**Software Engineer** · EVZone Group Africa · 2024–2026
+<picture><source media="(max-width: 700px)" srcset="assets/mono/role-mobile.svg"><img src="assets/mono/role.svg" alt="Software Engineer · EVZone Group Africa · 2024–2026"></picture>
 
-I build responsive shopping pages and connect them to REST APIs. My work at EVZone included seller onboarding, investigating bugs and testing releases with the team.
+<picture><source media="(max-width: 700px)" srcset="assets/mono/commerce-mobile.svg"><img src="assets/mono/commerce.svg" alt="I build responsive shopping pages and connect them to REST APIs. My work at EVZone included seller onboarding, investigating bugs and testing releases with the team."></picture>
 
-**[Explore the marketplace ↗](https://evzonemarketplace.com/)** &nbsp; · &nbsp; [Supplier portal ↗](https://supplier.evzonemarketplace.com/)
+<p><a href="https://evzonemarketplace.com/"><img src="assets/mono/link-explore-the-marketplace.svg" alt="Explore the marketplace"></a> &nbsp; <a href="https://supplier.evzonemarketplace.com/"><img src="assets/mono/link-supplier-portal.svg" alt="Supplier portal"></a></p>
 
-### School Management System
+<h3><img src="assets/mono/school.svg" alt="School Management System"></h3>
 
-`Python` `Django` `Django REST Framework`
+<picture><source media="(max-width: 700px)" srcset="assets/mono/stack-mobile.svg"><img src="assets/mono/stack.svg" alt="Python · Django · Django REST Framework"></picture>
 
-School staff can register one student or upload a whole class from a CSV file. Each student’s profile brings their details and invoices together. When a record fails validation, the API identifies which fields need attention.
+<picture><source media="(max-width: 700px)" srcset="assets/mono/records-mobile.svg"><img src="assets/mono/records.svg" alt="School staff can register one student or upload a whole class from a CSV file. Each student’s profile brings their details and invoices together. When a record fails validation, the API identifies which fields need attention."></picture>
 
-**[View repository ↗](https://github.com/ARIHO256/schoolmanagement)** &nbsp; · &nbsp; [CSV uploads](https://github.com/ARIHO256/schoolmanagement/blob/main/apps/students/views.py) &nbsp; · &nbsp; [API validation](https://github.com/ARIHO256/schoolmanagement/blob/main/School-Management-System/api/views.py)
+<p><a href="https://github.com/ARIHO256/schoolmanagement"><img src="assets/mono/link-view-repository.svg" alt="View repository"></a> &nbsp; <a href="https://github.com/ARIHO256/schoolmanagement/blob/main/apps/students/views.py"><img src="assets/mono/link-csv-uploads.svg" alt="CSV uploads"></a> &nbsp; <a href="https://github.com/ARIHO256/schoolmanagement/blob/main/School-Management-System/api/views.py"><img src="assets/mono/link-api-validation.svg" alt="API validation"></a></p>
 
-## 🛠 Languages and tools
+<h2><img src="assets/mono/skills.svg" alt="Languages and tools"></h2>
 
 <p align="center">
   <img width="460" src="https://skillicons.dev/icons?i=react,ts,js,vite,tailwind,flutter,java,python,django,postgres,mysql,docker,git,linux&amp;perline=7" alt="React, TypeScript, JavaScript, Vite, Tailwind CSS, Flutter, Java, Python, Django, PostgreSQL, MySQL, Docker, Git and Linux">
 </p>
 
-I’m also exploring how clinic staff could manage patient records and appointments in **MyDoctor HealthOS**, and building Android interfaces with **Flutter**.
+<picture><source media="(max-width: 700px)" srcset="assets/mono/interests-mobile.svg"><img src="assets/mono/interests.svg" alt="I’m also exploring how clinic staff could manage patient records and appointments in MyDoctor HealthOS, and building Android interfaces with Flutter."></picture>
 
-## 🤝 Get in touch
+<h2><img src="assets/mono/contact.svg" alt="Get in touch"></h2>
 
-I’m interested in full-stack, frontend and backend engineering roles, as well as junior Android opportunities.
+<picture><source media="(max-width: 700px)" srcset="assets/mono/roles-mobile.svg"><img src="assets/mono/roles.svg" alt="I’m interested in full-stack, frontend and backend engineering roles, as well as junior Android opportunities."></picture>
 
-**[nowamaaniariho@gmail.com](mailto:nowamaaniariho@gmail.com)** &nbsp; · &nbsp; [Kaggle](https://kaggle.com/achiever) &nbsp; · &nbsp; [X](https://twitter.com/nowamanariho) &nbsp; · &nbsp; [Instagram](https://instagram.com/nowaman) &nbsp; · &nbsp; [Facebook](https://fb.com/ariho%20nowaman)
+<p><a href="mailto:nowamaaniariho@gmail.com"><img src="assets/mono/link-nowamaaniariho-gmail-com.svg" alt="nowamaaniariho@gmail.com"></a> &nbsp; <a href="https://kaggle.com/achiever"><img src="assets/mono/link-kaggle.svg" alt="Kaggle"></a> &nbsp; <a href="https://twitter.com/nowamanariho"><img src="assets/mono/link-x.svg" alt="X"></a> &nbsp; <a href="https://instagram.com/nowaman"><img src="assets/mono/link-instagram.svg" alt="Instagram"></a> &nbsp; <a href="https://fb.com/ariho%20nowaman"><img src="assets/mono/link-facebook.svg" alt="Facebook"></a></p>
