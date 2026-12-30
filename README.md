@@ -1,43 +1,45 @@
-<h1 align="center">Ariho Nowamaani</h1>
-<p align="center"><strong>Full-Stack Software Engineer</strong> &nbsp;·&nbsp; Kampala, Uganda</p>
+<a href="https://a-bout-me-git-main-ariho256s-projects.vercel.app/"><img width="100%" src="assets/header.png" alt="Ariho Nowamaani · Full-Stack Software Engineer · Kampala, Uganda"></a>
+
 <p align="center">
-  <a href="https://a-bout-me-git-main-ariho256s-projects.vercel.app/"><strong>View portfolio</strong></a> &nbsp;·&nbsp;
-  <a href="mailto:nowamaaniariho@gmail.com">Email me</a> &nbsp;·&nbsp;
-  <a href="https://github.com/ARIHO256?tab=repositories">Browse repositories</a>
+  <a href="https://a-bout-me-git-main-ariho256s-projects.vercel.app/"><img src="assets/portfolio.svg" alt="View portfolio"></a>
+  <a href="https://github.com/ARIHO256?tab=repositories"><img src="assets/code.svg" alt="Repositories"></a>
+  <a href="mailto:nowamaaniariho@gmail.com"><img src="assets/email.svg" alt="Email me"></a>
 </p>
 
-I build web applications with **React, TypeScript, Python and Django**. I like working on both sides of an API, from the form someone fills in to the way the server validates and stores their data.
+## 👋 Hi, I’m Ariho
 
-I joined **EVZone Group Africa** in 2024 while studying software engineering at **Bugema University**. I graduated with a BSc in November 2026.
+I build web applications with **React, TypeScript, Python and Django**. I like following a feature all the way from a form in the browser to the API that validates the data and the database that stores it.
 
-## Selected work
+I joined **EVZone Group Africa** in 2024 while studying at **Bugema University**, where I earned my BSc in Software Engineering in November 2026.
+
+## 💻 Selected work
 
 ### EVZone Marketplace
-*Software Engineer · EVZone Group Africa · 2024–2026*
 
-I built responsive shopping pages and connected them to REST APIs. I also worked on seller onboarding, investigated bugs and helped the team test and deploy updates.
+**Software Engineer** · EVZone Group Africa · 2024–2026
 
-[Explore the marketplace](https://evzonemarketplace.com/) · [Visit the supplier portal](https://supplier.evzonemarketplace.com/)
+I built responsive shopping pages, connected them to REST APIs and worked on seller onboarding. I also investigated bugs and helped the team test and deploy updates.
+
+**[Explore the marketplace ↗](https://evzonemarketplace.com/)** &nbsp; · &nbsp; [Supplier portal ↗](https://supplier.evzonemarketplace.com/)
 
 ### School Management System
-*Python · Django · Django REST Framework*
 
-School staff can register students individually or upload a class list from a CSV file. The student profile brings personal details and invoices together. The API returns field-level errors when a student record fails validation.
+`Python` `Django` `Django REST Framework`
 
-[View repository](https://github.com/ARIHO256/schoolmanagement) · [Student records and CSV uploads](https://github.com/ARIHO256/schoolmanagement/blob/main/apps/students/views.py) · [API validation](https://github.com/ARIHO256/schoolmanagement/blob/main/School-Management-System/api/views.py)
+School staff can register one student or upload a whole class from a CSV file. Each student’s profile brings their details and invoices together. When a record fails validation, the API identifies which fields need attention.
 
-## Technical skills
+**[View repository ↗](https://github.com/ARIHO256/schoolmanagement)** &nbsp; · &nbsp; [CSV uploads](https://github.com/ARIHO256/schoolmanagement/blob/main/apps/students/views.py) &nbsp; · &nbsp; [API validation](https://github.com/ARIHO256/schoolmanagement/blob/main/School-Management-System/api/views.py)
 
-| Area | Technologies |
-| :--- | :--- |
-| Frontend | React, TypeScript, JavaScript, Vite, Tailwind CSS |
-| Backend | Python, Django, Django REST Framework, Java |
-| Databases | PostgreSQL, MySQL |
-| Mobile | Flutter, Android |
-| Development tools | Git, GitHub, Docker, Linux, Ubuntu |
+## 🛠 Languages and tools
 
-I’m also exploring how clinic staff could manage patient records and appointments in **MyDoctor HealthOS** using React, Django REST Framework and PostgreSQL.
+<p align="center">
+  <img width="460" src="https://skillicons.dev/icons?i=react,ts,js,vite,tailwind,flutter,java,python,django,postgres,mysql,docker,git,linux&amp;perline=7" alt="React, TypeScript, JavaScript, Vite, Tailwind CSS, Flutter, Java, Python, Django, PostgreSQL, MySQL, Docker, Git and Linux">
+</p>
 
-## Get in touch
+I’m also exploring how clinic staff could manage patient records and appointments in **MyDoctor HealthOS**, and building Android interfaces with **Flutter**.
 
-I’m interested in full-stack, backend and frontend engineering roles, as well as junior Android opportunities. Reach me at [nowamaaniariho@gmail.com](mailto:nowamaaniariho@gmail.com).
+## 🤝 Get in touch
+
+I’m interested in full-stack, frontend and backend engineering roles, as well as junior Android opportunities.
+
+**[nowamaaniariho@gmail.com](mailto:nowamaaniariho@gmail.com)** &nbsp; · &nbsp; [Kaggle](https://kaggle.com/achiever) &nbsp; · &nbsp; [X](https://twitter.com/nowamanariho) &nbsp; · &nbsp; [Instagram](https://instagram.com/nowaman) &nbsp; · &nbsp; [Facebook](https://fb.com/ariho%20nowaman)
